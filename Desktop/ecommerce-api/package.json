@@ -1,0 +1,22 @@
+{
+  "name": "ecommerce-product-catalog-api",
+  "version": "1.0.0",
+  "description": "Production-ready REST API for an e-commerce product catalog",
+  "license": "ISC",
+  "author": "Betechified Backend developers",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "joi": "^17.13.3",
+    "mongoose": "^8.0.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
