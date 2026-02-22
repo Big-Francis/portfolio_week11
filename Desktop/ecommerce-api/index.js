@@ -32,7 +32,7 @@ app.get('/', (req, res) => {
       pagination: 'GET /api/products?page=1&limit=10',
       sorting: 'GET /api/products?sort=price',
       sortDescending: 'GET /api/products?sort=-price',
-      search: 'GET /api/products?search=laptop',
+      search: 'GET /api/products?search=laptop', 
       filterByCategory: 'GET /api/products?category=Electronics',
       filterByStock: 'GET /api/products?inStock=true',
       priceRange: 'GET /api/products?minPrice=10&maxPrice=500',
